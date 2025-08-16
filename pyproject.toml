@@ -1,0 +1,29 @@
+[project]
+name = "tuto-pdf-llm"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Your Name",email = "you@example.com"}
+]
+readme = "README.md"
+requires-python = ">=3.13,<4.0"
+dependencies = [
+    "motor (>=3.7.1,<4.0.0)",
+    "fastapi (>=0.116.1,<0.117.0)",
+    "pydantic (>=2.11.7,<3.0.0)",
+    "uvicorn (>=0.35.0,<0.36.0)",
+    "python-dotenv (>=1.1.1,<2.0.0)",
+    "pypdf (>=5.9.0,<6.0.0)",
+    "python-multipart (>=0.0.20,<0.0.21)",
+    "langchain (>=0.3.27,<0.4.0)",
+    "langchain-ollama (>=0.3.6,<0.4.0)",
+    "langchain-chroma (>=0.2.5,<0.3.0)"
+]
+
+[tool.poetry]
+packages = [{include = "app"}]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
