@@ -17,4 +17,8 @@ installer les dépendances suivantes pour doter le projet par le volet LLM/RAG
 &nbsp;&nbsp;&nbsp;poetry add langchain langchain-ollama langchain-chroma  
 ajouter les dépendances fastapi motor et pydantic pour le fonctionnement normal de notre application restful
 &nbsp;&nbsp;&nbsp;poetry add fastapi motor pydantic[dotenv] uvicorn
+lancer l'application
+&nbsp;&nbsp;&nbsp;poetry run uvicorn app.main:app --reload --env-file .env
+
+
 
